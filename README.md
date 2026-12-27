@@ -12,6 +12,12 @@ The project focuses on NIFTY 50 and BANK NIFTY options, integrating mathematical
 
 It also investigates the statistical efficiency of variance reduction techniques and the impact of hedging frequency and transaction costs on portfolio risk.
 
+## Technical Documentation
+
+For detailed mathematical derivations, implementation methodology,
+input parameters, numerical validation and experimental results,
+refer to the [Technical Documentation](DOCUMENTATION.md).
+
 ## 2. Project Objectives
 
 - Implement and compare analytical and numerical option pricing models.
