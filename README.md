@@ -1,8 +1,8 @@
-# options-pricing-volatility-and-hedging
-A Python-based derivatives analytics platform for options valuation, volatility analysis, Greeks, Monte Carlo simulation, numerical validation and dynamic delta hedging.
-
 
 # Options Pricing, Volatility Analytics and Dynamic Hedging
+
+A Python-based derivatives analytics platform for options valuation, volatility analysis, Greeks, Monte Carlo simulation, numerical validation and dynamic delta hedging.
+
 
 ## 1. Project Overview
 
